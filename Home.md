@@ -1,1 +1,1 @@
-Welcome to the slab-games-short-rpg wiki!
+みんなで自由にWikiを更新しましょう！
